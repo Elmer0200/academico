@@ -73,3 +73,10 @@ print(f"  - Nota U-II: {datos_notas['U_II']}")
 print(f"  - Nivel: {datos_notas['nivel']}")
 print(f"  - Retroalimentacion: {datos_notas['obsv']}")
 print(f"  - Percentil: {datos_notas['percentil']}")
+
+
+@app.get("/desarrollado-por")
+def desarrollado_por():
+    return {
+        "desarrollado_por": "ELMER GABRIEL QUISPE PONCE"
+    }
