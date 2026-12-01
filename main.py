@@ -200,3 +200,10 @@ def consultar_usuario(email: str = Depends(verificar_token)):
         raise HTTPException(404, "Usuario no encontrado")
 
     return usuario
+
+
+@app.get("/desarrollado-por")
+def desarrollado_por():
+    return {
+        "desarrollado_por": "ELMER GABRIEL QUISPE PONCE"
+    }
